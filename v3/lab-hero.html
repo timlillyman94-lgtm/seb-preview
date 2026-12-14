@@ -33,7 +33,7 @@
 </div></header>
 <main>
 <div class="lab-item" id="option-a">
-  <div class="lab-label"><div class="wrap"><strong>Option A: Current</strong><span>The baseline: split layout, rounded photo, white ground.</span></div></div>
+  <div class="lab-label"><div class="wrap"><strong>Option A: Current</strong><span>The baseline: split layout, rounded photo, white ground.</span><button type="button" class="replay">Replay</button></div></div>
   <section class="hero "><div class="wrap">
   <div class="note-pin"></div>
   <div class="hero-grid">
@@ -41,7 +41,7 @@
       <h1>Calmer classrooms, and systems your staff keep running</h1>
       <p class="lead">SEB Collective works with school leaders to understand what&#39;s driving behaviour, build a whole-school approach that fits, and stay alongside your team until they&#39;re running it themselves.</p>
       <div class="ctas"><a class="btn btn-primary" href="#book">Book a free discovery call</a><a class="btn btn-ghost" href="#">Find your starting point</a></div>
-      <p class="fine">A free 30 minute online call with Jake or Adam. No obligation.</p>
+      
     </div>
     <figure class="hero-photo" style="margin-top:0;margin-bottom:0">
       <img src="assets/training-room.jpg" alt="Jake running a training day with a school staff team">
@@ -51,7 +51,7 @@
 
 </div>
 <div class="lab-item" id="option-b">
-  <div class="lab-label"><div class="wrap"><strong>Option B: Photo bleeds to the edge</strong><span>The photo runs off the right edge of the screen and stands taller, so it feels less like a framed card.</span></div></div>
+  <div class="lab-label"><div class="wrap"><strong>Option B: Photo bleeds to the edge</strong><span>The photo runs off the right edge of the screen and stands taller, so it feels less like a framed card.</span><button type="button" class="replay">Replay</button></div></div>
   <section class="hero v-bleed"><div class="wrap">
   <div class="note-pin"></div>
   <div class="hero-grid">
@@ -59,7 +59,7 @@
       <h1>Calmer classrooms, and systems your staff keep running</h1>
       <p class="lead">SEB Collective works with school leaders to understand what&#39;s driving behaviour, build a whole-school approach that fits, and stay alongside your team until they&#39;re running it themselves.</p>
       <div class="ctas"><a class="btn btn-primary" href="#book">Book a free discovery call</a><a class="btn btn-ghost" href="#">Find your starting point</a></div>
-      <p class="fine">A free 30 minute online call with Jake or Adam. No obligation.</p>
+      
     </div>
     <figure class="hero-photo" style="margin-top:0;margin-bottom:0">
       <img src="assets/training-room.jpg" alt="Jake running a training day with a school staff team">
@@ -69,7 +69,7 @@
 
 </div>
 <div class="lab-item" id="option-c">
-  <div class="lab-label"><div class="wrap"><strong>Option C: Pale blue ground, credentials in the hero</strong><span>A cool tint behind the hero, and a plain credentials line under the buttons in place of the call details.</span></div></div>
+  <div class="lab-label"><div class="wrap"><strong>Option C: Pale blue ground, credentials in the hero</strong><span>A cool tint behind the hero, and a plain credentials line under the buttons in place of the call details.</span><button type="button" class="replay">Replay</button></div></div>
   <section class="hero v-tint"><div class="wrap">
   <div class="note-pin"></div>
   <div class="hero-grid">
@@ -87,7 +87,7 @@
 
 </div>
 <div class="lab-item" id="option-d">
-  <div class="lab-label"><div class="wrap"><strong>Option D: Type-led headline</strong><span>A larger headline across the full width, with the intro, buttons and a wider photo underneath.</span></div></div>
+  <div class="lab-label"><div class="wrap"><strong>Option D: Type-led headline</strong><span>A larger headline across the full width, with the intro, buttons and a wider photo underneath.</span><button type="button" class="replay">Replay</button></div></div>
   <section class="hero v-type"><div class="wrap">
   <div class="note-pin"></div>
   <div class="hero-grid">
@@ -95,7 +95,7 @@
       <h1>Calmer classrooms, and systems your staff keep running</h1>
       <p class="lead">SEB Collective works with school leaders to understand what&#39;s driving behaviour, build a whole-school approach that fits, and stay alongside your team until they&#39;re running it themselves.</p>
       <div class="ctas"><a class="btn btn-primary" href="#book">Book a free discovery call</a><a class="btn btn-ghost" href="#">Find your starting point</a></div>
-      <p class="fine">A free 30 minute online call with Jake or Adam. No obligation.</p>
+      
     </div>
     <figure class="hero-photo" style="margin-top:0;margin-bottom:0">
       <img src="assets/training-room.jpg" alt="Jake running a training day with a school staff team">
@@ -105,7 +105,7 @@
 
 </div>
 <div class="lab-item" id="option-e">
-  <div class="lab-label"><div class="wrap"><strong>Option E: Tier bands as the base</strong><span>Three bands in the tier colours (sky, blue, navy) form the base of the hero, echoing the logo and MTSS.</span></div></div>
+  <div class="lab-label"><div class="wrap"><strong>Option E: Tier bands as the base</strong><span>Three bands in the tier colours (sky, blue, navy) form the base of the hero, echoing the logo and MTSS.</span><button type="button" class="replay">Replay</button></div></div>
   <section class="hero v-tierbase"><div class="wrap">
   <div class="note-pin"></div>
   <div class="hero-grid">
@@ -113,7 +113,7 @@
       <h1>Calmer classrooms, and systems your staff keep running</h1>
       <p class="lead">SEB Collective works with school leaders to understand what&#39;s driving behaviour, build a whole-school approach that fits, and stay alongside your team until they&#39;re running it themselves.</p>
       <div class="ctas"><a class="btn btn-primary" href="#book">Book a free discovery call</a><a class="btn btn-ghost" href="#">Find your starting point</a></div>
-      <p class="fine">A free 30 minute online call with Jake or Adam. No obligation.</p>
+      
     </div>
     <figure class="hero-photo" style="margin-top:0;margin-bottom:0">
       <img src="assets/training-room.jpg" alt="Jake running a training day with a school staff team">
@@ -122,6 +122,14 @@
 </div></section>
 
 </div></main>
+<script>
+document.querySelectorAll('.replay').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var s = b.closest('.lab-item').querySelector('section');
+    s.replaceWith(s.cloneNode(true));
+  });
+});
+</script>
 <script>
 (function () {
   var btn = document.getElementById('toggleNotes');
