@@ -1,0 +1,42 @@
+/* Design lab: variant styles under review. Approved tweaks move into site.css; rejected ones are deleted. */
+.lab-bar .switch a { min-width: 30px; text-align: center; }
+.lab-item + .lab-item { border-top: 8px solid #0d1f30; }
+.lab-label { background: #fff6dd; border-bottom: 1px solid #ecd9a6; }
+.lab-label .wrap { padding-top: 12px; padding-bottom: 12px; display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; }
+.lab-label strong { font-family: var(--display); color: var(--navy); font-size: 18px; }
+.lab-label span { color: #6f4b00; font-size: 15.5px; }
+
+/* Hero B: photo bleeds off the right edge */
+@media (min-width: 981px) {
+  .v-bleed { padding-top: 40px; }
+  .v-bleed .wrap { max-width: none; padding-right: 0; padding-left: max(32px, calc((100% - 1200px) / 2 + 32px)); }
+  .v-bleed .hero-photo { margin-right: 0; }
+  .v-bleed .hero-photo img { border-radius: var(--r-lg) 0 0 var(--r-lg); aspect-ratio: 4 / 3.7; }
+}
+
+/* Hero C: tinted ground, credentials line */
+.v-tint { background: var(--tint); }
+.v-tint .fine { font-weight: 600; color: var(--navy); font-size: 16px; }
+
+/* Hero D: type-led */
+.v-type .hero-copy { display: contents; }
+.v-type h1 { grid-column: 1 / -1; font-size: clamp(42px, 6.2vw, 86px); max-width: 17ch; margin-bottom: 0; }
+@media (min-width: 981px) {
+  .v-type .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); row-gap: 36px; align-items: start; }
+  .v-type .lead { grid-column: 1; grid-row: 2; }
+  .v-type .ctas { grid-column: 1; grid-row: 3; margin-top: 0; }
+  .v-type .fine { grid-column: 1; grid-row: 4; }
+  .v-type .hero-photo { grid-column: 2; grid-row: 2 / 5; margin-right: 0; }
+  .v-type .hero-photo img { aspect-ratio: 16 / 10; }
+}
+@media (max-width: 980px) { .v-type h1 { margin-bottom: 8px; } }
+
+/* Hero E: tier bands as the base */
+.v-tierbase { position: relative; padding-bottom: calc(clamp(48px, 6vw, 88px) + 30px); }
+.v-tierbase::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 30px;
+  background:
+    linear-gradient(var(--sky), var(--sky)) center 0 / 28% 10px no-repeat,
+    linear-gradient(var(--blue), var(--blue)) center 10px / 60% 10px no-repeat,
+    linear-gradient(var(--navy), var(--navy)) center 20px / 100% 10px no-repeat;
+}
