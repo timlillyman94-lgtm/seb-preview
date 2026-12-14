@@ -379,3 +379,9 @@ footer .legal { border-top: 1px solid rgba(255,255,255,.12); margin-top: 40px; p
 .cr-v4 .ci svg { color: var(--blue); }
 @media (max-width: 980px) { .cr-v4 .wrap { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 600px) { .cr-v4 .grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Podcast platforms: "Available on" + platform marks (Tim 2026-12-15) */
+.listen { align-items: center; }
+.listen .avail { font-size: 15.5px; color: var(--muted); margin-right: 4px; }
+.listen a { display: inline-flex; align-items: center; gap: 8px; }
+.listen a svg { width: 22px; height: 22px; flex: 0 0 auto; }
