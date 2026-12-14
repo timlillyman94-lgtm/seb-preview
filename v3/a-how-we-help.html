@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <div class="vbar"><div class="wrap">
@@ -86,10 +87,10 @@
   <div class="intro"><h2>From first meeting to running it yourselves</h2>
   <p class="lead">A clear structure your leadership team can plan around, built so the systems keep working after we step back.</p></div>
   <div class="timeline">
-    <div class="stop"><div class="when">Year 1, Term 1</div><h3>Needs assessment</h3><p>We look at your data, systems and priorities together, then agree a roadmap.</p></div>
-    <div class="stop"><div class="when">Year 1, Terms 2 to 4</div><h3>Training and coaching</h3><p>A team training day and a coaches meeting each term, built around your plan.</p></div>
-    <div class="stop"><div class="when">Year 2</div><h3>Refine and embed</h3><p>Tier 2 and Tier 1 refinement, with a fidelity check to show what&#39;s working.</p></div>
-    <div class="stop opt"><div class="when">Year 3, optional</div><h3>Sustain</h3><p>Lighter support focused on running it without us.</p></div>
+    <div class="stop" style="--n:0"><div class="when">Year 1, Term 1</div><h3>Needs assessment</h3><p>We look at your data, systems and priorities together, then agree a roadmap.</p></div>
+    <div class="stop" style="--n:1"><div class="when">Year 1, Terms 2 to 4</div><h3>Training and coaching</h3><p>A team training day and a coaches meeting each term, built around your plan.</p></div>
+    <div class="stop" style="--n:2"><div class="when">Year 2</div><h3>Refine and embed</h3><p>Tier 2 and Tier 1 refinement, with a fidelity check to show what&#39;s working.</p></div>
+    <div class="stop opt" style="--n:3"><div class="when">Year 3, optional</div><h3>Sustain</h3><p>Lighter support focused on running it without us.</p></div>
   </div>
   <div class="how-foot"><p>Plus <strong>12 hours of school-based technical assistance</strong> each year, for one school or shared across a <strong>Community of Schools</strong>.</p>
   <a class="btn btn-primary btn-icon" href="#book"><span>Talk it through with us</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg></span></a></div>
@@ -133,6 +134,12 @@
   function set(on) { document.body.classList.toggle('notes', on); btn.setAttribute('aria-pressed', on ? 'true' : 'false'); btn.textContent = on ? 'Hide design notes' : 'Show design notes'; }
   btn.addEventListener('click', function () { set(!document.body.classList.contains('notes')); });
   if (location.hash === '#notes') set(true);
+})();
+(function () {
+  var els = document.querySelectorAll('.seq');
+  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('play'); }); return; }
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('play'); io.unobserve(e.target); } }); }, { threshold: 0.35 });
+  els.forEach(function (e) { io.observe(e); });
 })();
 </script>
 </body>

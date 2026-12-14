@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <div class="vbar"><div class="wrap"><span><strong>Mockups for discussion, not the live site.</strong></span><span class="tools"><button type="button" id="toggleNotes" aria-pressed="false">Show design notes</button></span></div></div>
@@ -47,6 +48,12 @@
   function set(on) { document.body.classList.toggle('notes', on); btn.setAttribute('aria-pressed', on ? 'true' : 'false'); btn.textContent = on ? 'Hide design notes' : 'Show design notes'; }
   btn.addEventListener('click', function () { set(!document.body.classList.contains('notes')); });
   if (location.hash === '#notes') set(true);
+})();
+(function () {
+  var els = document.querySelectorAll('.seq');
+  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('play'); }); return; }
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('play'); io.unobserve(e.target); } }); }, { threshold: 0.35 });
+  els.forEach(function (e) { io.observe(e); });
 })();
 </script>
 </body>
