@@ -386,3 +386,7 @@ footer .legal { border-top: 1px solid rgba(255,255,255,.12); margin-top: 40px; p
 .listen a { display: inline-flex; align-items: center; gap: 8px; }
 .listen a svg { width: 22px; height: 22px; flex: 0 0 auto; }
 .face { object-fit: cover; }
+
+/* Hero headline size for the longer proposition (Tim 2026-12-15) */
+.hero h1 { font-size: clamp(38px, 4.2vw, 54px); }
+@media (max-width: 600px) { .hero h1 { font-size: 34px; } }
