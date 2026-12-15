@@ -6,3 +6,17 @@
 .lab-label strong { font-family: var(--display); color: var(--navy); font-size: 18px; }
 .lab-label .replay { margin-left: auto; background: var(--navy); color: #fff; border: 0; border-radius: 999px; padding: 6px 14px; font: 600 13px var(--text); cursor: pointer; }
 
+
+/* ===== Proof lab ===== */
+.stars { display: inline-flex; gap: 3px; vertical-align: middle; }
+.rate-line { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin: -4px 0 18px; }
+.rate-num { font: 700 clamp(30px, 3.2vw, 42px)/1 var(--display); color: var(--navy); letter-spacing: -0.02em; }
+.rate-num small { font-size: .5em; color: var(--muted); font-weight: 600; letter-spacing: 0; }
+.proof-split { display: grid; grid-template-columns: minmax(0, .55fr) minmax(0, 1.45fr); gap: var(--gap); align-items: start; }
+.rate-card { background: var(--navy); color: var(--on-navy); border-radius: var(--r-lg); padding: 28px; display: grid; gap: 10px; justify-items: start; }
+.rate-card .big { font: 700 64px/1 var(--display); color: #fff; letter-spacing: -0.03em; }
+.rate-card .cap { font-size: 14.5px; color: var(--on-navy-muted); }
+.quotes.stacked { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+.quotes blockquote .stars { display: flex; margin-bottom: 10px; }
+.quotes blockquote .q { display: block; }
+@media (max-width: 980px) { .proof-split { grid-template-columns: minmax(0, 1fr); } }
