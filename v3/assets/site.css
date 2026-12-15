@@ -392,38 +392,13 @@ footer .legal { border-top: 1px solid rgba(255,255,255,.12); margin-top: 40px; p
 @media (max-width: 600px) { .hero h1 { font-size: 34px; } }
 
 /* ===== Direction C: story-led (2026-12-15) ===== */
-.compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
-.compare .col { border-radius: var(--r-lg); padding: clamp(24px, 3vw, 36px); }
-.compare .before { background: #fff; box-shadow: inset 0 0 0 1.5px var(--line); }
-.compare .after { background: var(--navy); color: var(--on-navy); }
-.compare .after h3 { color: #fff; }
-.compare ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
-.compare li { position: relative; padding-left: 32px; font-size: 17px; }
-.compare .before li { color: var(--muted); }
-.compare .before li::before { content: ""; position: absolute; left: 4px; top: 11px; width: 12px; height: 2px; background: #a9b4bf; }
-.compare .after li::before { content: ""; position: absolute; left: 2px; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--amber)
   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23142c42' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center / 11px no-repeat; }
-@media (max-width: 980px) { .compare, .cmp { grid-template-columns: minmax(0, 1fr); } }
 
 /* ===== Proof star rating (Tim 2026-12-15, lab option 1) ===== */
 .stars { display: inline-flex; gap: 3px; vertical-align: middle; }
 #proof .intro .stars { display: flex; margin-bottom: 14px; }
 
-/* ===== Comparison, round 2 (Tim 2026-12-15): read clearly as one vs the other ===== */
-.compare { grid-template-columns: minmax(0, .9fr) auto minmax(0, 1.1fr); align-items: center; gap: clamp(14px, 2vw, 24px); margin-top: 8px; }
-.compare .before { background: transparent; box-shadow: inset 0 0 0 1.5px #c9d3de; }
-.compare .before h3 { color: var(--muted); }
-.compare .after { box-shadow: 0 24px 48px -24px rgba(20,44,66,.55); padding: clamp(28px, 3.4vw, 42px); }
-.compare .who { color: var(--amber); font: 600 15px/1.2 var(--display); margin-bottom: 6px; }
-.compare li { padding-left: 36px; }
-.compare li::before { display: none; }
-.compare .mk { position: absolute; left: 0; top: 2px; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; }
-.compare .mk svg { width: 14px; height: 14px; }
-.compare .before .mk { background: #e4e9ef; color: #7d8a97; }
-.compare .after .mk { background: var(--amber); color: var(--navy); }
-.compare .vs { width: 52px; height: 52px; border-radius: 50%; background: #fff; color: var(--navy); display: grid; place-items: center;
   font: 700 17px/1 var(--display); box-shadow: 0 0 0 6px var(--tint), 0 6px 18px -6px rgba(20,44,66,.35); }
-@media (max-width: 980px) { .compare .vs { justify-self: center; margin: -6px 0; } }
 
 /* ===== Proof: implementation results chart (mockup, pending permission) ===== */
 .results { margin-top: clamp(40px, 5vw, 64px); padding: clamp(24px, 3vw, 36px); border-radius: var(--r-lg); background: var(--tint); }
@@ -450,3 +425,23 @@ footer .legal { border-top: 1px solid rgba(255,255,255,.12); margin-top: 40px; p
 /* results chart: figures shown as placeholders (Tim 2026-12-15: disclaimer line removed) */
 .bar span.ph { right: 6px; padding: 1px 5px; font-size: 12px; background: #fff6dd; color: #6f4b00; border: 1px dashed #c98f12; border-radius: 4px; }
 .results { padding-bottom: clamp(48px, 5vw, 60px); }
+
+/* ===== Why section: the bridge (Tim 2026-12-15, lab option 2) ===== */
+.bridge-fig { margin: 8px 0 0; position: relative; }
+.bridge-fig svg { width: 100%; height: auto; display: block; }
+.bridge-fig .bank { fill: var(--navy); }
+.bridge-fig .deck { stroke: var(--navy); stroke-width: 10; stroke-linecap: round; }
+.bridge-fig .arch { fill: none; stroke: var(--blue); stroke-width: 4; }
+.bridge-fig .pier rect { fill: var(--sky); }
+.bridge-art { position: relative; }
+.bridge-banks { position: absolute; left: 0; right: 0; top: 52%; bottom: 0; display: flex; justify-content: space-between; align-items: center; }
+.bridge-banks strong { color: #fff; font: 600 clamp(12px, 1.4vw, 17px)/1.2 var(--display); width: 17%; text-align: center; padding: 0 6px; }
+.bridge-ends { display: none; }
+.bridge-piers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 16px; margin: 40px 21% 0; text-align: center; }
+.bridge-piers h3 { margin-bottom: 4px; }
+.bridge-piers p { margin: 0; color: var(--muted); font-size: 16px; }
+@media (max-width: 760px) {
+  .bridge-banks { display: none; }
+  .bridge-ends { display: flex; justify-content: space-between; margin-top: 10px; font: 600 14px/1.2 var(--display); color: var(--navy); }
+  .bridge-piers { margin: 32px 0 0; grid-template-columns: minmax(0, 1fr); gap: 20px; text-align: left; }
+}
