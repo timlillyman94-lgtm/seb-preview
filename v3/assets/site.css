@@ -560,3 +560,29 @@ nav.main .dd-menu a:hover { background: var(--tint); }
 .related a:hover strong { color: var(--blue); }
 @media (max-width: 860px) { .post-feature { grid-template-columns: minmax(0, 1fr); } }
 img.face[src$="adam.jpg"], img.face[src$="jake.jpg"], .author img { object-position: 50% 18%; }
+
+/* ===== Podcast episode page ===== */
+.ep-hero-grid { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: clamp(24px, 3.5vw, 44px); align-items: center; }
+.ep-hero-grid .face { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; }
+.ep-hero h1 { font-size: clamp(32px, 4vw, 50px); margin: 6px 0 8px; }
+.ep-hero .ep-guest { font-size: 18px; color: var(--muted); margin: 0 0 18px; }
+.ep-hero .listen { margin-bottom: 0; }
+.player { margin-top: 32px; }
+.ep-points h3 { font-size: 20px; margin: 28px 0 6px; }
+.ep-points p { margin: 0; }
+.res-list { list-style: none; padding: 0; margin: 0; }
+.res-list li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.res-list a { font-weight: 600; display: block; }
+.res-list span { color: var(--muted); font-size: 15.5px; }
+.author.guest { align-items: flex-start; }
+@media (max-width: 640px) { .ep-hero-grid { grid-template-columns: minmax(0, 1fr); } .ep-hero-grid .face { width: 112px; height: 112px; } }
+
+/* ===== Overview: pages to review ===== */
+ol.review { list-style: none; counter-reset: rv; padding: 0; margin: 20px 0 0; }
+ol.review li { counter-increment: rv; position: relative; padding: 14px 0 14px 44px; border-top: 1px solid var(--line); }
+ol.review li::before { content: counter(rv); position: absolute; left: 0; top: 14px; width: 30px; height: 30px; border-radius: 50%; background: var(--navy); color: #fff; font: 700 15px/30px var(--display); text-align: center; }
+ol.review a { text-decoration: none; display: block; }
+ol.review a strong { display: block; color: var(--navy); font-family: var(--display); font-size: 18px; }
+ol.review a span { color: var(--muted); font-size: 15.5px; }
+ol.review a:hover strong { color: var(--blue); text-decoration: underline; }
+ol.review a.sub { display: inline-block; margin-top: 6px; font-weight: 600; font-size: 15.5px; color: var(--blue); text-decoration: underline; }
