@@ -595,3 +595,6 @@ ol.review a.sub { display: inline-block; margin-top: 6px; font-weight: 600; font
 .transcript { margin-top: 36px; }
 .transcript summary h2 { font-size: 21px; margin: 0; }
 @media (max-width: 760px) { .ep-media { grid-template-columns: minmax(0, 1fr); } }
+.card .card-h { font-size: clamp(26px, 2.6vw, 34px); margin: 0 0 12px; }
+ol.review-shared { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; max-width: 1000px; }
+@media (max-width: 760px) { ol.review-shared { grid-template-columns: minmax(0, 1fr); } }
