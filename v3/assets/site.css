@@ -586,3 +586,12 @@ ol.review a strong { display: block; color: var(--navy); font-family: var(--disp
 ol.review a span { color: var(--muted); font-size: 15.5px; }
 ol.review a:hover strong { color: var(--blue); text-decoration: underline; }
 ol.review a.sub { display: inline-block; margin-top: 6px; font-weight: 600; font-size: 15.5px; color: var(--blue); text-decoration: underline; }
+.ep-dates { display: flex; gap: 8px; margin: -8px 0 18px; font-size: 15px; }
+.ep-media { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 36px); margin-top: 32px; align-items: start; }
+.ep-media .video { aspect-ratio: 16 / 9; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; margin: 0; }
+.chapters h2 { font-size: 19px; margin: 0 0 8px; }
+.chapters ol { list-style: none; padding: 0; margin: 0 0 16px; }
+.chapters li { padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 16px; display: flex; gap: 12px; align-items: baseline; }
+.transcript { margin-top: 36px; }
+.transcript summary h2 { font-size: 21px; margin: 0; }
+@media (max-width: 760px) { .ep-media { grid-template-columns: minmax(0, 1fr); } }
